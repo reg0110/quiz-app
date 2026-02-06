@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi Quiz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="app">
+    <h1>Mini Quiz 🧠</h1>
+    <p id="pregunta">¿Cuál es la capital de México?</p>
+
+    <div class="botones">
+      <button onclick="responder('mal')">Guadalajara</button>
+      <button onclick="responder('bien')">CDMX</button>
+      <button onclick="responder('mal')">Monterrey</button>
+    </div>
+
+    <p id="resultado"></p>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
